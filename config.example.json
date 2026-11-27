@@ -1,0 +1,10 @@
+{
+  "api_url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "model": "gemini-2.5-flash",
+  "reasoning_effort": "none",
+  "temperature": 0.25,
+  "timeout": 15,
+  "include_signoff": false,
+  "guide_path": "~/.config/mac-mail-en-polish/style_and_glossary.md"
+}
